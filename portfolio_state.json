@@ -6,39 +6,9 @@
       "entry_price": 58.0374,
       "shares": 17,
       "entry_date": "2026-11-20",
-      "stop_loss": 61.47,
-      "stop_order_id": "6b09ee38-1a79-4050-a33b-d0e7f39ade27",
+      "stop_loss": 62.88,
+      "stop_order_id": "6b0de288-1def-4f10-b69c-5b91f8fb31a4",
       "target_price": 69.64488
-    },
-    {
-      "ticker": "CSGP",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 29.54,
-      "shares": 33,
-      "entry_date": "2026-11-20",
-      "stop_loss": 32.55,
-      "stop_order_id": "6b09ee3a-0539-40f8-bb20-d7a1f6e1044d",
-      "target_price": 35.448
-    },
-    {
-      "ticker": "ADBE",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 224.1283,
-      "shares": 4,
-      "entry_date": "2026-11-23",
-      "stop_loss": 227.71,
-      "stop_order_id": "6b09ee39-abda-469a-9c2e-997890b3b968",
-      "target_price": 268.95396
-    },
-    {
-      "ticker": "AZN",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 177.315,
-      "shares": 4,
-      "entry_date": "2026-11-23",
-      "stop_loss": 182.16,
-      "stop_order_id": "6b09ee3b-09c5-456a-a194-be9be93b8089",
-      "target_price": 212.778
     },
     {
       "ticker": "AMGN",
@@ -46,13 +16,52 @@
       "entry_price": 449.3965,
       "shares": 0.308235,
       "entry_date": "2026-11-23",
-      "stop_loss": 464.09,
+      "stop_loss": 467.13,
       "stop_order_id": null,
       "target_price": 539.2758,
       "note": "Fractional position -- Robinhood rejects stop_market on fractional quantities (platform limitation, documented 2026-11-09). No standing stop order exists. Must be manually checked against stop_loss/target_price every cycle and sold immediately at market if the stop is breached."
     }
   ],
   "closed_positions": [
+    {
+      "ticker": "ADBE",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 224.1283,
+      "exit_price": 227.57,
+      "shares": 4,
+      "entry_date": "2026-11-23",
+      "exit_date": "2026-11-30",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (227.71, ratcheted up on 2026-11-27's cycle from 11/25's new high) filled at 14:38:36 UTC, a few cents below the stop trigger. A modest win over the one-week hold.",
+      "realized_pnl": 13.7668,
+      "realized_pnl_pct": 1.54
+    },
+    {
+      "ticker": "AZN",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 177.315,
+      "exit_price": 182.16,
+      "shares": 4,
+      "entry_date": "2026-11-23",
+      "exit_date": "2026-11-30",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (182.16, ratcheted up on 2026-11-27's cycle from 11/25's new high) filled right at the stop trigger at 16:10:19 UTC. A solid win over the one-week hold.",
+      "realized_pnl": 19.38,
+      "realized_pnl_pct": 2.73
+    },
+    {
+      "ticker": "CSGP",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 29.54,
+      "exit_price": 33.3215,
+      "shares": 33,
+      "entry_date": "2026-11-20",
+      "exit_date": "2026-11-30",
+      "exit_reason": "stop_loss",
+      "exit_note": "Daily trailing-stop ratchet computed a new level (33.80, from 11/27's low after a new high) that was already ABOVE the live price (33.34) by the time of placement -- the already-breached-level edge case. Cancelled the old resting stop (32.55) and exited via immediate market sell instead of placing a stop already through the money. A strong win locking in most of the run from 29.54 up near 35 -- CSGP had been closing in on its +20% target.",
+      "realized_pnl": 124.8095,
+      "realized_pnl_pct": 12.80
+    },
     {
       "ticker": "TSLA",
       "pattern": "Three Red Days Reversal",
