@@ -1,5 +1,8 @@
 {
-  "as_of_date": "2026-11-27",
-  "generated_at": "2026-11-30T13:12:00Z",
-  "candidates": []
+  "as_of_date": "2026-11-30",
+  "generated_at": "2026-12-01T13:13:00Z",
+  "candidates": [
+    {"ticker": "KDP", "day1_close": 35.63, "day1_low": 35.460, "day2_close": 35.45, "day2_low": 35.275, "day3_close": 34.11, "day3_low": 33.490},
+    {"ticker": "DLTR", "day1_close": 152.21, "day1_low": 150.9526, "day2_close": 148.53, "day2_low": 146.480, "day3_close": 147.31, "day3_low": 145.360}
+  ]
 }
