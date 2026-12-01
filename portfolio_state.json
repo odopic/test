@@ -1,16 +1,6 @@
 {
   "open_positions": [
     {
-      "ticker": "CTSH",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 58.0374,
-      "shares": 17,
-      "entry_date": "2026-11-20",
-      "stop_loss": 62.88,
-      "stop_order_id": "6b0de288-1def-4f10-b69c-5b91f8fb31a4",
-      "target_price": 69.64488
-    },
-    {
       "ticker": "AMGN",
       "pattern": "Three Red Days Reversal",
       "entry_price": 449.3965,
@@ -23,6 +13,19 @@
     }
   ],
   "closed_positions": [
+    {
+      "ticker": "CTSH",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 58.0374,
+      "exit_price": 62.75,
+      "shares": 17,
+      "entry_date": "2026-11-20",
+      "exit_date": "2026-12-01",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (62.88, ratcheted up on 2026-11-30's cycle from 11/27's new high) filled mid-session at 14:34:34 UTC, a few cents below the trigger. A strong win over the 11-day hold.",
+      "realized_pnl": 80.1142,
+      "realized_pnl_pct": 8.12
+    },
     {
       "ticker": "ADBE",
       "pattern": "Three Red Days Reversal",
