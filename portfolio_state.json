@@ -10,6 +10,16 @@
       "stop_order_id": null,
       "target_price": 539.2758,
       "note": "Fractional position -- Robinhood rejects stop_market on fractional quantities (platform limitation, documented 2026-11-09). No standing stop order exists. Must be manually checked against stop_loss/target_price every cycle and sold immediately at market if the stop is breached."
+    },
+    {
+      "ticker": "DLTR",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 147.38,
+      "shares": 6,
+      "entry_date": "2026-12-02",
+      "stop_loss": 141.52,
+      "stop_order_id": "6b108598-6bc4-439a-ba2a-a3aeb8b96c2a",
+      "target_price": 176.86
     }
   ],
   "closed_positions": [
