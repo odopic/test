@@ -1,8 +1,10 @@
 {
-  "as_of_date": "2026-11-30",
-  "generated_at": "2026-12-01T13:13:00Z",
+  "as_of_date": "2026-12-01",
+  "generated_at": "2026-12-02T13:14:00Z",
   "candidates": [
-    {"ticker": "KDP", "day1_close": 35.63, "day1_low": 35.460, "day2_close": 35.45, "day2_low": 35.275, "day3_close": 34.11, "day3_low": 33.490},
-    {"ticker": "DLTR", "day1_close": 152.21, "day1_low": 150.9526, "day2_close": 148.53, "day2_low": 146.480, "day3_close": 147.31, "day3_low": 145.360}
+    {"ticker": "MSFT", "day1_close": 492.85, "day1_low": 488.83, "day2_close": 487.20, "day2_low": 485.79, "day3_close": 475.46, "day3_low": 471.96},
+    {"ticker": "ISRG", "day1_close": 430.18, "day1_low": 423.23, "day2_close": 428.83, "day2_low": 425.555, "day3_close": 416.49, "day3_low": 415.11},
+    {"ticker": "PAYX", "day1_close": 118.13, "day1_low": 117.75, "day2_close": 115.30, "day2_low": 114.555, "day3_close": 114.31, "day3_low": 113.685},
+    {"ticker": "DLTR", "day1_close": 148.53, "day1_low": 146.48, "day2_close": 147.31, "day2_low": 145.36, "day3_close": 142.59, "day3_low": 141.61}
   ]
 }
