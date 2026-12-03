@@ -1,10 +1,12 @@
 {
-  "as_of_date": "2026-12-01",
-  "generated_at": "2026-12-02T13:14:00Z",
+  "as_of_date": "2026-12-02",
+  "generated_at": "2026-12-03T13:15:00Z",
   "candidates": [
-    {"ticker": "MSFT", "day1_close": 492.85, "day1_low": 488.83, "day2_close": 487.20, "day2_low": 485.79, "day3_close": 475.46, "day3_low": 471.96},
-    {"ticker": "ISRG", "day1_close": 430.18, "day1_low": 423.23, "day2_close": 428.83, "day2_low": 425.555, "day3_close": 416.49, "day3_low": 415.11},
-    {"ticker": "PAYX", "day1_close": 118.13, "day1_low": 117.75, "day2_close": 115.30, "day2_low": 114.555, "day3_close": 114.31, "day3_low": 113.685},
-    {"ticker": "DLTR", "day1_close": 148.53, "day1_low": 146.48, "day2_close": 147.31, "day2_low": 145.36, "day3_close": 142.59, "day3_low": 141.61}
+    {"ticker": "ADBE", "day1_close": 226.43, "day1_low": 226.35, "day2_close": 223.14, "day2_low": 221.40, "day3_close": 222.81, "day3_low": 220.31},
+    {"ticker": "QCOM", "day1_close": 170.73, "day1_low": 170.56, "day2_close": 170.67, "day2_low": 167.22, "day3_close": 166.60, "day3_low": 165.92},
+    {"ticker": "CMCSA", "day1_close": 25.60, "day1_low": 25.33, "day2_close": 25.35, "day2_low": 25.22, "day3_close": 25.29, "day3_low": 25.13},
+    {"ticker": "CTAS", "day1_close": 225.80, "day1_low": 225.49, "day2_close": 224.15, "day2_low": 223.50, "day3_close": 223.65, "day3_low": 222.285},
+    {"ticker": "ROST", "day1_close": 216.51, "day1_low": 215.80, "day2_close": 212.78, "day2_low": 211.86, "day3_close": 207.62, "day3_low": 207.29},
+    {"ticker": "CPRT", "day1_close": 31.95, "day1_low": 31.93, "day2_close": 30.23, "day2_low": 29.96, "day3_close": 29.66, "day3_low": 29.605}
   ]
 }
