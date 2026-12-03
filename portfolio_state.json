@@ -6,7 +6,7 @@
       "entry_price": 449.3965,
       "shares": 0.308235,
       "entry_date": "2026-11-23",
-      "stop_loss": 467.13,
+      "stop_loss": 471.78,
       "stop_order_id": null,
       "target_price": 539.2758,
       "note": "Fractional position -- Robinhood rejects stop_market on fractional quantities (platform limitation, documented 2026-11-09). No standing stop order exists. Must be manually checked against stop_loss/target_price every cycle and sold immediately at market if the stop is breached."
@@ -20,6 +20,36 @@
       "stop_loss": 141.52,
       "stop_order_id": "6b108598-6bc4-439a-ba2a-a3aeb8b96c2a",
       "target_price": 176.86
+    },
+    {
+      "ticker": "QCOM",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 168.03,
+      "shares": 5,
+      "entry_date": "2026-12-03",
+      "stop_loss": 164.00,
+      "stop_order_id": "6b11d72f-2467-4321-8454-4b85758a32c6",
+      "target_price": 201.64
+    },
+    {
+      "ticker": "CTAS",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 218.131,
+      "shares": 4,
+      "entry_date": "2026-12-03",
+      "stop_loss": 214.54,
+      "stop_order_id": "6b11d742-219b-46ba-89b3-441567a64599",
+      "target_price": 261.76
+    },
+    {
+      "ticker": "ROST",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 206.97,
+      "shares": 4,
+      "entry_date": "2026-12-03",
+      "stop_loss": 203.68,
+      "stop_order_id": "6b11d752-0d88-4328-933e-95d6df9616e6",
+      "target_price": 248.36
     }
   ],
   "closed_positions": [
