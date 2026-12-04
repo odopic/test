@@ -17,19 +17,9 @@
       "entry_price": 147.38,
       "shares": 6,
       "entry_date": "2026-12-02",
-      "stop_loss": 141.52,
-      "stop_order_id": "6b108598-6bc4-439a-ba2a-a3aeb8b96c2a",
+      "stop_loss": 144.25,
+      "stop_order_id": "6b132892-d15f-4470-801d-50925ead52f4",
       "target_price": 176.86
-    },
-    {
-      "ticker": "QCOM",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 168.03,
-      "shares": 5,
-      "entry_date": "2026-12-03",
-      "stop_loss": 164.00,
-      "stop_order_id": "6b11d72f-2467-4321-8454-4b85758a32c6",
-      "target_price": 201.64
     },
     {
       "ticker": "CTAS",
@@ -40,19 +30,35 @@
       "stop_loss": 214.54,
       "stop_order_id": "6b11d742-219b-46ba-89b3-441567a64599",
       "target_price": 261.76
+    }
+  ],
+  "closed_positions": [
+    {
+      "ticker": "QCOM",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 168.03,
+      "exit_price": 163.185,
+      "shares": 5,
+      "entry_date": "2026-12-03",
+      "exit_date": "2026-12-04",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (164.00, set at entry 12/3, never ratcheted since no new high was made in its one-day hold) gapped through right at market open at 14:30:00 UTC, filling at 163.185 -- below the stop trigger (normal stop_market behavior on a gap down). A short one-day hold ended in a loss.",
+      "realized_pnl": -24.245,
+      "realized_pnl_pct": -2.89
     },
     {
       "ticker": "ROST",
       "pattern": "Three Red Days Reversal",
       "entry_price": 206.97,
+      "exit_price": 203.59,
       "shares": 4,
       "entry_date": "2026-12-03",
-      "stop_loss": 203.68,
-      "stop_order_id": "6b11d752-0d88-4328-933e-95d6df9616e6",
-      "target_price": 248.36
-    }
-  ],
-  "closed_positions": [
+      "exit_date": "2026-12-04",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (203.68, set at entry 12/3, never ratcheted since no new high was made in its one-day hold) filled mid-session at 20:02:13 UTC, a few cents below the trigger. A short one-day hold ended in a loss.",
+      "realized_pnl": -13.54,
+      "realized_pnl_pct": -1.64
+    },
     {
       "ticker": "CTSH",
       "pattern": "Three Red Days Reversal",
