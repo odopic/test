@@ -1,38 +1,66 @@
 {
   "open_positions": [
     {
+      "ticker": "META",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 650.98,
+      "shares": 1,
+      "entry_date": "2026-12-07",
+      "stop_loss": 622.45,
+      "stop_order_id": "6b171d54-46eb-4aea-ba90-fcdf7e21a09b",
+      "target_price": 781.18
+    },
+    {
+      "ticker": "APP",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 388.77,
+      "shares": 2,
+      "entry_date": "2026-12-07",
+      "stop_loss": 378.00,
+      "stop_order_id": "6b171d55-dd3d-4d8a-b4cc-2316fe5ebc72",
+      "target_price": 466.52
+    }
+  ],
+  "closed_positions": [
+    {
       "ticker": "AMGN",
       "pattern": "Three Red Days Reversal",
       "entry_price": 449.3965,
+      "exit_price": 480.92,
       "shares": 0.308235,
       "entry_date": "2026-11-23",
-      "stop_loss": 471.78,
-      "stop_order_id": null,
-      "target_price": 539.2758,
-      "note": "Fractional position -- Robinhood rejects stop_market on fractional quantities (platform limitation, documented 2026-11-09). No standing stop order exists. Must be manually checked against stop_loss/target_price every cycle and sold immediately at market if the stop is breached."
+      "exit_date": "2026-12-07",
+      "exit_reason": "stop_loss",
+      "exit_note": "Fractional position, manually tracked (no standing order). Daily trailing-stop ratchet computed a new level (482.01, from Friday 12/4's low after a clean new high both close and high) that was already ABOVE the live price (481.195) by the time of the check -- the already-breached-level edge case. Sold at market immediately rather than carry an already-through-the-money level. A strong win locking in most of the run from 449.40 up near 489.",
+      "realized_pnl": 9.72,
+      "realized_pnl_pct": 7.01
     },
     {
       "ticker": "DLTR",
       "pattern": "Three Red Days Reversal",
       "entry_price": 147.38,
+      "exit_price": 149.895,
       "shares": 6,
       "entry_date": "2026-12-02",
-      "stop_loss": 144.25,
-      "stop_order_id": "6b132892-d15f-4470-801d-50925ead52f4",
-      "target_price": 176.86
+      "exit_date": "2026-12-07",
+      "exit_reason": "stop_loss",
+      "exit_note": "Daily trailing-stop ratchet computed a new level (150.60, from Friday 12/4's low after a clean new high) that was already ABOVE the live price (149.87) by the time of placement -- the already-breached-level edge case. Cancelled the old resting stop (144.25) and exited via immediate market sell instead of placing a stop already through the money. A modest win.",
+      "realized_pnl": 15.07,
+      "realized_pnl_pct": 1.70
     },
     {
       "ticker": "CTAS",
       "pattern": "Three Red Days Reversal",
       "entry_price": 218.131,
+      "exit_price": 219.823,
       "shares": 4,
       "entry_date": "2026-12-03",
-      "stop_loss": 214.54,
-      "stop_order_id": "6b11d742-219b-46ba-89b3-441567a64599",
-      "target_price": 261.76
-    }
-  ],
-  "closed_positions": [
+      "exit_date": "2026-12-07",
+      "exit_reason": "stop_loss",
+      "exit_note": "Daily trailing-stop ratchet computed a new level (220.69, from Friday 12/4's low after a clean new high) that was already ABOVE the live price (219.73) by the time of placement -- the already-breached-level edge case. Cancelled the old resting stop (214.54) and exited via immediate market sell instead of placing a stop already through the money. A modest win.",
+      "realized_pnl": 6.75,
+      "realized_pnl_pct": 0.77
+    },
     {
       "ticker": "QCOM",
       "pattern": "Three Red Days Reversal",
