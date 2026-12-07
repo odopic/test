@@ -1,7 +1,10 @@
 {
-  "as_of_date": "2026-12-03",
-  "generated_at": "2026-12-04T13:12:00Z",
+  "as_of_date": "2026-12-04",
+  "generated_at": "2026-12-07T13:20:00Z",
   "candidates": [
-    {"ticker": "CPRT", "day1_close": 30.23, "day1_low": 29.96, "day2_close": 29.66, "day2_low": 29.605, "day3_close": 27.77, "day3_low": 27.675}
+    {"ticker": "AAPL", "day1_close": 350.95, "day1_low": 349.46, "day2_close": 346.85, "day2_low": 343.72, "day3_close": 345.87, "day3_low": 344.27},
+    {"ticker": "META", "day1_close": 646.30, "day1_low": 637.707, "day2_close": 627.51, "day2_low": 625.00, "day3_close": 625.70, "day3_low": 622.45},
+    {"ticker": "PEP", "day1_close": 141.37, "day1_low": 141.15, "day2_close": 139.51, "day2_low": 138.80, "day3_close": 138.17, "day3_low": 137.58},
+    {"ticker": "APP", "day1_close": 422.37, "day1_low": 417.45, "day2_close": 400.83, "day2_low": 390.0301, "day3_close": 387.49, "day3_low": 378.00}
   ]
 }
