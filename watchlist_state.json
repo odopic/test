@@ -1,10 +1,8 @@
 {
-  "as_of_date": "2026-12-04",
-  "generated_at": "2026-12-07T13:20:00Z",
+  "as_of_date": "2026-12-07",
+  "generated_at": "2026-12-08T13:15:00Z",
   "candidates": [
-    {"ticker": "AAPL", "day1_close": 350.95, "day1_low": 349.46, "day2_close": 346.85, "day2_low": 343.72, "day3_close": 345.87, "day3_low": 344.27},
-    {"ticker": "META", "day1_close": 646.30, "day1_low": 637.707, "day2_close": 627.51, "day2_low": 625.00, "day3_close": 625.70, "day3_low": 622.45},
-    {"ticker": "PEP", "day1_close": 141.37, "day1_low": 141.15, "day2_close": 139.51, "day2_low": 138.80, "day3_close": 138.17, "day3_low": 137.58},
-    {"ticker": "APP", "day1_close": 422.37, "day1_low": 417.45, "day2_close": 400.83, "day2_low": 390.0301, "day3_close": 387.49, "day3_low": 378.00}
+    {"ticker": "PEP", "day1_close": 139.51, "day1_low": 138.80, "day2_close": 138.17, "day2_low": 137.58, "day3_close": 137.65, "day3_low": 137.50},
+    {"ticker": "DDOG", "day1_close": 190.53, "day1_low": 186.1174, "day2_close": 186.54, "day2_low": 178.00, "day3_close": 174.64, "day3_low": 173.99}
   ]
 }
