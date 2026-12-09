@@ -1,23 +1,13 @@
 {
   "open_positions": [
     {
-      "ticker": "META",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 650.98,
-      "shares": 1,
-      "entry_date": "2026-12-07",
-      "stop_loss": 637.32,
-      "stop_order_id": "6b186e7c-c88a-4027-8132-df4bea2a2792",
-      "target_price": 781.18
-    },
-    {
       "ticker": "APP",
       "pattern": "Three Red Days Reversal",
       "entry_price": 388.77,
       "shares": 2,
       "entry_date": "2026-12-07",
-      "stop_loss": 383.54,
-      "stop_order_id": "6b186e7d-14f3-40c3-8087-0fab811c907c",
+      "stop_loss": 386.50,
+      "stop_order_id": "6b19c000-3a15-456b-a263-4956090d21ef",
       "target_price": 466.52
     },
     {
@@ -26,12 +16,86 @@
       "entry_price": 188.9985,
       "shares": 5,
       "entry_date": "2026-12-08",
-      "stop_loss": 173.99,
-      "stop_order_id": "6b186ea4-1ddb-42fa-952f-364f788ed57c",
+      "stop_loss": 175.00,
+      "stop_order_id": "6b19c001-264e-4c19-8634-50202100b0c6",
       "target_price": 226.80
+    },
+    {
+      "ticker": "ADI",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 341.78,
+      "shares": 2,
+      "entry_date": "2026-12-09",
+      "stop_loss": 332.11,
+      "stop_order_id": "6b19c0b2-a869-48dd-a76f-3059a4a92508",
+      "target_price": 410.14
+    },
+    {
+      "ticker": "LRCX",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 190.34,
+      "shares": 5,
+      "entry_date": "2026-12-09",
+      "stop_loss": 183.40,
+      "stop_order_id": "6b19c0b2-c23c-4d2f-baf2-a5f0c819e9e9",
+      "target_price": 228.41
+    },
+    {
+      "ticker": "KLAC",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 142.30,
+      "shares": 7,
+      "entry_date": "2026-12-09",
+      "stop_loss": 136.87,
+      "stop_order_id": "6b19c0b3-c255-450a-aee6-fdd0acf0d780",
+      "target_price": 170.76
+    },
+    {
+      "ticker": "NXPI",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 258.988,
+      "shares": 3,
+      "entry_date": "2026-12-09",
+      "stop_loss": 250.14,
+      "stop_order_id": "6b19c0b4-3c3e-4d96-bf24-105395548b2c",
+      "target_price": 310.79
+    },
+    {
+      "ticker": "AEP",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 127.79,
+      "shares": 3,
+      "entry_date": "2026-12-09",
+      "stop_loss": 124.46,
+      "stop_order_id": "6b19c0b5-7d28-47fc-afbd-a0ab162c1a7c",
+      "target_price": 153.35
+    },
+    {
+      "ticker": "ON",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 63.95,
+      "shares": 1.839874,
+      "entry_date": "2026-12-09",
+      "stop_loss": 61.70,
+      "stop_order_id": null,
+      "target_price": 76.74,
+      "note": "Fractional position (sub-$300-remaining-buying-power rule: sized via full remaining buying power $117.66 after AEP left under $300) -- Robinhood rejects stop_market on fractional quantities. No standing stop order exists. Must be manually checked against stop_loss/target_price every cycle and sold immediately at market if the stop is breached."
     }
   ],
   "closed_positions": [
+    {
+      "ticker": "META",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 650.98,
+      "exit_price": 650.82,
+      "shares": 1,
+      "entry_date": "2026-12-07",
+      "exit_date": "2026-12-09",
+      "exit_reason": "stop_loss",
+      "exit_note": "Daily trailing-stop ratchet computed a new level (655.20, from Tuesday 12/8's low after a clean new high) that was already ABOVE the live price (650.80) by the time of placement -- the already-breached-level edge case. Cancelled the old resting stop (637.32) and exited via immediate market sell instead of placing a stop already through the money. Essentially a breakeven exit, a hair below entry.",
+      "realized_pnl": -0.18,
+      "realized_pnl_pct": -0.03
+    },
     {
       "ticker": "AMGN",
       "pattern": "Three Red Days Reversal",
