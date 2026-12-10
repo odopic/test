@@ -6,69 +6,9 @@
       "entry_price": 388.77,
       "shares": 2,
       "entry_date": "2026-12-07",
-      "stop_loss": 386.50,
-      "stop_order_id": "6b19c000-3a15-456b-a263-4956090d21ef",
+      "stop_loss": 428.50,
+      "stop_order_id": "6b1b1193-a5bf-4c41-8cac-ea7e96a430d4",
       "target_price": 466.52
-    },
-    {
-      "ticker": "DDOG",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 188.9985,
-      "shares": 5,
-      "entry_date": "2026-12-08",
-      "stop_loss": 175.00,
-      "stop_order_id": "6b19c001-264e-4c19-8634-50202100b0c6",
-      "target_price": 226.80
-    },
-    {
-      "ticker": "ADI",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 341.78,
-      "shares": 2,
-      "entry_date": "2026-12-09",
-      "stop_loss": 332.11,
-      "stop_order_id": "6b19c0b2-a869-48dd-a76f-3059a4a92508",
-      "target_price": 410.14
-    },
-    {
-      "ticker": "LRCX",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 190.34,
-      "shares": 5,
-      "entry_date": "2026-12-09",
-      "stop_loss": 183.40,
-      "stop_order_id": "6b19c0b2-c23c-4d2f-baf2-a5f0c819e9e9",
-      "target_price": 228.41
-    },
-    {
-      "ticker": "KLAC",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 142.30,
-      "shares": 7,
-      "entry_date": "2026-12-09",
-      "stop_loss": 136.87,
-      "stop_order_id": "6b19c0b3-c255-450a-aee6-fdd0acf0d780",
-      "target_price": 170.76
-    },
-    {
-      "ticker": "NXPI",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 258.988,
-      "shares": 3,
-      "entry_date": "2026-12-09",
-      "stop_loss": 250.14,
-      "stop_order_id": "6b19c0b4-3c3e-4d96-bf24-105395548b2c",
-      "target_price": 310.79
-    },
-    {
-      "ticker": "AEP",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 127.79,
-      "shares": 3,
-      "entry_date": "2026-12-09",
-      "stop_loss": 124.46,
-      "stop_order_id": "6b19c0b5-7d28-47fc-afbd-a0ab162c1a7c",
-      "target_price": 153.35
     },
     {
       "ticker": "ON",
@@ -80,9 +20,97 @@
       "stop_order_id": null,
       "target_price": 76.74,
       "note": "Fractional position (sub-$300-remaining-buying-power rule: sized via full remaining buying power $117.66 after AEP left under $300) -- Robinhood rejects stop_market on fractional quantities. No standing stop order exists. Must be manually checked against stop_loss/target_price every cycle and sold immediately at market if the stop is breached."
+    },
+    {
+      "ticker": "KHC",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 24.955,
+      "shares": 40,
+      "entry_date": "2026-12-10",
+      "stop_loss": 24.18,
+      "stop_order_id": "6b1b11a3-e135-43ef-9816-8489d204a377",
+      "target_price": 29.95
     }
   ],
   "closed_positions": [
+    {
+      "ticker": "DDOG",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 188.9985,
+      "exit_price": 175.00,
+      "shares": 5,
+      "entry_date": "2026-12-08",
+      "exit_date": "2026-12-10",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (175.00, ratcheted up on 2026-12-09's cycle from 12/8's low) filled mid-session at 20:12:53 UTC as the broad selloff that started hitting megacaps and defensives continued into this Thursday-entered batch of positions.",
+      "realized_pnl": -70.01,
+      "realized_pnl_pct": -7.41
+    },
+    {
+      "ticker": "ADI",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 341.78,
+      "exit_price": 331.92,
+      "shares": 2,
+      "entry_date": "2026-12-09",
+      "exit_date": "2026-12-10",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (332.11, set at entry 12/9) filled mid-session at 15:24:46 UTC, a one-day hold ending in a loss as the semis sector pulled back hard.",
+      "realized_pnl": -19.74,
+      "realized_pnl_pct": -2.89
+    },
+    {
+      "ticker": "LRCX",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 190.34,
+      "exit_price": 183.35,
+      "shares": 5,
+      "entry_date": "2026-12-09",
+      "exit_date": "2026-12-10",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (183.40, set at entry 12/9) filled mid-session at 16:00:06 UTC, a one-day hold ending in a loss alongside the broader semis pullback.",
+      "realized_pnl": -34.97,
+      "realized_pnl_pct": -3.68
+    },
+    {
+      "ticker": "KLAC",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 142.30,
+      "exit_price": 136.87,
+      "shares": 7,
+      "entry_date": "2026-12-09",
+      "exit_date": "2026-12-10",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (136.87, set at entry 12/9) filled mid-session at 18:29:26 UTC, a one-day hold ending in a loss alongside the broader semis pullback.",
+      "realized_pnl": -38.03,
+      "realized_pnl_pct": -3.82
+    },
+    {
+      "ticker": "NXPI",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 258.988,
+      "exit_price": 250.00,
+      "shares": 3,
+      "entry_date": "2026-12-09",
+      "exit_date": "2026-12-10",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (250.14, set at entry 12/9) filled mid-session at 15:18:48 UTC, a one-day hold ending in a loss alongside the broader semis pullback.",
+      "realized_pnl": -26.98,
+      "realized_pnl_pct": -3.47
+    },
+    {
+      "ticker": "AEP",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 127.79,
+      "exit_price": 124.45,
+      "shares": 3,
+      "entry_date": "2026-12-09",
+      "exit_date": "2026-12-10",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (124.46, set at entry 12/9) filled mid-session at 17:51:16 UTC, a one-day hold ending in a loss as utilities joined the broad selloff.",
+      "realized_pnl": -10.02,
+      "realized_pnl_pct": -2.61
+    },
     {
       "ticker": "META",
       "pattern": "Three Red Days Reversal",
