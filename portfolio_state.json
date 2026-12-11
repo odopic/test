@@ -6,8 +6,8 @@
       "entry_price": 388.77,
       "shares": 2,
       "entry_date": "2026-12-07",
-      "stop_loss": 428.50,
-      "stop_order_id": "6b1b1193-a5bf-4c41-8cac-ea7e96a430d4",
+      "stop_loss": 431.50,
+      "stop_order_id": "6b1c630e-7e2a-492e-916d-a029ac9d633c",
       "target_price": 466.52
     },
     {
@@ -30,6 +30,26 @@
       "stop_loss": 24.18,
       "stop_order_id": "6b1b11a3-e135-43ef-9816-8489d204a377",
       "target_price": 29.95
+    },
+    {
+      "ticker": "PYPL",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 55.485,
+      "shares": 18,
+      "entry_date": "2026-12-11",
+      "stop_loss": 53.99,
+      "stop_order_id": "6b1c6322-8eed-4b71-affc-66a82c30ec95",
+      "target_price": 66.58
+    },
+    {
+      "ticker": "DASH",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 171.87,
+      "shares": 5,
+      "entry_date": "2026-12-11",
+      "stop_loss": 164.22,
+      "stop_order_id": "6b1c6323-ce9f-4540-9fce-447776bf1398",
+      "target_price": 206.24
     }
   ],
   "closed_positions": [
