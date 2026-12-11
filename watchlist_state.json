@@ -1,18 +1,19 @@
 {
-  "as_of_date": "2026-12-09",
-  "generated_at": "2026-12-10T13:15:00Z",
+  "as_of_date": "2026-12-10",
+  "generated_at": "2026-12-11T13:15:00Z",
   "candidates": [
-    {"ticker": "GOOGL", "day1_close": 287.75, "day1_low": 286.74, "day2_close": 284.55, "day2_low": 283.87, "day3_close": 282.54, "day3_low": 278.36},
-    {"ticker": "GOOG", "day1_close": 283.98, "day1_low": 283.1001, "day2_close": 280.06, "day2_low": 279.84, "day3_close": 278.59, "day3_low": 274.45},
-    {"ticker": "COST", "day1_close": 1096.73, "day1_low": 1094.65, "day2_close": 1085.86, "day2_low": 1082.82, "day3_close": 1081.25, "day3_low": 1075.365},
-    {"ticker": "TMUS", "day1_close": 168.87, "day1_low": 168.51, "day2_close": 165.34, "day2_low": 163.35, "day3_close": 163.15, "day3_low": 158.90},
-    {"ticker": "SBUX", "day1_close": 109.24, "day1_low": 109.03, "day2_close": 108.55, "day2_low": 107.65, "day3_close": 108.08, "day3_low": 106.23},
-    {"ticker": "PYPL", "day1_close": 57.84, "day1_low": 57.62, "day2_close": 57.11, "day2_low": 56.83, "day3_close": 56.81, "day3_low": 56.32},
-    {"ticker": "CSX", "day1_close": 51.68, "day1_low": 51.61, "day2_close": 50.78, "day2_low": 50.10, "day3_close": 49.70, "day3_low": 49.61},
-    {"ticker": "ROP", "day1_close": 489.66, "day1_low": 488.2575, "day2_close": 486.53, "day2_low": 486.23, "day3_close": 483.73, "day3_low": 480.53},
-    {"ticker": "KDP", "day1_close": 34.78, "day1_low": 34.72, "day2_close": 34.59, "day2_low": 34.34, "day3_close": 34.18, "day3_low": 33.525},
-    {"ticker": "XEL", "day1_close": 80.91, "day1_low": 80.505, "day2_close": 79.78, "day2_low": 79.565, "day3_close": 79.29, "day3_low": 78.73},
-    {"ticker": "GEHC", "day1_close": 84.25, "day1_low": 83.27, "day2_close": 82.74, "day2_low": 82.675, "day3_close": 80.53, "day3_low": 79.78},
-    {"ticker": "KHC", "day1_close": 25.68, "day1_low": 25.645, "day2_close": 25.34, "day2_low": 25.08, "day3_close": 24.63, "day3_low": 24.31}
+    {"ticker": "GOOGL", "day1_close": 284.55, "day1_low": 283.87, "day2_close": 282.54, "day2_low": 278.36, "day3_close": 271.98, "day3_low": 270.56},
+    {"ticker": "GOOG", "day1_close": 280.06, "day1_low": 279.84, "day2_close": 278.59, "day2_low": 274.45, "day3_close": 268.34, "day3_low": 267.10},
+    {"ticker": "COST", "day1_close": 1085.86, "day1_low": 1082.82, "day2_close": 1081.25, "day2_low": 1075.365, "day3_close": 1066.32, "day3_low": 1061.97},
+    {"ticker": "TMUS", "day1_close": 165.34, "day1_low": 163.35, "day2_close": 163.15, "day2_low": 158.90, "day3_close": 161.43, "day3_low": 159.7386},
+    {"ticker": "SBUX", "day1_close": 108.55, "day1_low": 107.65, "day2_close": 108.08, "day2_low": 106.23, "day3_close": 104.19, "day3_low": 103.715},
+    {"ticker": "PYPL", "day1_close": 57.11, "day1_low": 56.83, "day2_close": 56.81, "day2_low": 56.32, "day3_close": 54.56, "day3_low": 53.9889},
+    {"ticker": "CSX", "day1_close": 50.78, "day1_low": 50.10, "day2_close": 49.70, "day2_low": 49.61, "day3_close": 48.21, "day3_low": 48.1501},
+    {"ticker": "ROP", "day1_close": 486.53, "day1_low": 486.23, "day2_close": 483.73, "day2_low": 480.53, "day3_close": 472.56, "day3_low": 471.57},
+    {"ticker": "DASH", "day1_close": 174.04, "day1_low": 170.00, "day2_close": 172.505, "day2_low": 169.00, "day3_close": 166.38, "day3_low": 164.22},
+    {"ticker": "KDP", "day1_close": 34.59, "day1_low": 34.34, "day2_close": 34.18, "day2_low": 33.525, "day3_close": 33.09, "day3_low": 32.735},
+    {"ticker": "EXC", "day1_close": 45.35, "day1_low": 45.3212, "day2_close": 45.16, "day2_low": 44.585, "day3_close": 44.44, "day3_low": 44.41},
+    {"ticker": "XEL", "day1_close": 79.78, "day1_low": 79.565, "day2_close": 79.29, "day2_low": 78.73, "day3_close": 77.90, "day3_low": 77.80},
+    {"ticker": "GEHC", "day1_close": 82.74, "day1_low": 82.675, "day2_close": 80.53, "day2_low": 79.78, "day3_close": 77.84, "day3_low": 77.54}
   ]
 }
