@@ -1,44 +1,13 @@
 {
   "open_positions": [
     {
-      "ticker": "APP",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 388.77,
-      "shares": 2,
-      "entry_date": "2026-12-07",
-      "stop_loss": 431.50,
-      "stop_order_id": "6b1c630e-7e2a-492e-916d-a029ac9d633c",
-      "target_price": 466.52
-    },
-    {
-      "ticker": "ON",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 63.95,
-      "shares": 1.839874,
-      "entry_date": "2026-12-09",
-      "stop_loss": 61.70,
-      "stop_order_id": null,
-      "target_price": 76.74,
-      "note": "Fractional position (sub-$300-remaining-buying-power rule: sized via full remaining buying power $117.66 after AEP left under $300) -- Robinhood rejects stop_market on fractional quantities. No standing stop order exists. Must be manually checked against stop_loss/target_price every cycle and sold immediately at market if the stop is breached."
-    },
-    {
-      "ticker": "KHC",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 24.955,
-      "shares": 40,
-      "entry_date": "2026-12-10",
-      "stop_loss": 24.18,
-      "stop_order_id": "6b1b11a3-e135-43ef-9816-8489d204a377",
-      "target_price": 29.95
-    },
-    {
       "ticker": "PYPL",
       "pattern": "Three Red Days Reversal",
       "entry_price": 55.485,
       "shares": 18,
       "entry_date": "2026-12-11",
-      "stop_loss": 53.99,
-      "stop_order_id": "6b1c6322-8eed-4b71-affc-66a82c30ec95",
+      "stop_loss": 54.51,
+      "stop_order_id": "6b205792-6c55-4d41-bb36-f4a7dc64ecc8",
       "target_price": 66.58
     },
     {
@@ -47,12 +16,101 @@
       "entry_price": 171.87,
       "shares": 5,
       "entry_date": "2026-12-11",
-      "stop_loss": 164.22,
-      "stop_order_id": "6b1c6323-ce9f-4540-9fce-447776bf1398",
+      "stop_loss": 168.89,
+      "stop_order_id": "6b205793-2717-4309-8b2f-fc10bd90ee0b",
       "target_price": 206.24
+    },
+    {
+      "ticker": "PEP",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 139.00,
+      "shares": 7,
+      "entry_date": "2026-12-14",
+      "stop_loss": 132.44,
+      "stop_order_id": "6b2057e2-2206-40c0-ba2d-73a0d7337c51",
+      "target_price": 166.80
+    },
+    {
+      "ticker": "SBUX",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 104.715,
+      "shares": 9,
+      "entry_date": "2026-12-14",
+      "stop_loss": 102.50,
+      "stop_order_id": "6b2057f5-55f9-4d29-beb1-7dd5a74dfad9",
+      "target_price": 125.66
+    },
+    {
+      "ticker": "DDOG",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 176.1543,
+      "shares": 5,
+      "entry_date": "2026-12-14",
+      "stop_loss": 163.21,
+      "stop_order_id": "6b205806-932b-4212-9b7b-c79924ec5df1",
+      "target_price": 211.39
+    },
+    {
+      "ticker": "XEL",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 77.0585,
+      "shares": 12,
+      "entry_date": "2026-12-14",
+      "stop_loss": 75.45,
+      "stop_order_id": "6b205817-4a0e-40c1-9b36-fd24e41c78a1",
+      "target_price": 92.47
+    },
+    {
+      "ticker": "TEAM",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 123.935,
+      "shares": 7,
+      "entry_date": "2026-12-14",
+      "stop_loss": 121.72,
+      "stop_order_id": "6b205825-c52c-4a19-a06c-0d55aeaaade2",
+      "target_price": 148.72
     }
   ],
   "closed_positions": [
+    {
+      "ticker": "APP",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 388.77,
+      "exit_price": 431.29,
+      "shares": 2,
+      "entry_date": "2026-12-07",
+      "exit_date": "2026-12-14",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (431.50, ratcheted up on 2026-12-11's cycle after a clean new high both close and high vs 12/10) filled at 15:49:38 UTC. A strong win locking in most of the run from 388.77 up near 449.",
+      "realized_pnl": 85.02,
+      "realized_pnl_pct": 10.94
+    },
+    {
+      "ticker": "ON",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 63.95,
+      "exit_price": 61.602,
+      "shares": 1.839874,
+      "entry_date": "2026-12-09",
+      "exit_date": "2026-12-14",
+      "exit_reason": "stop_loss",
+      "exit_note": "Fractional position, manually tracked (no standing order). The 2026-12-11 ratchet computed a new level (61.35, close-only new high) below the existing stop (61.70), so per protocol the stop was left unchanged at 61.70. Found already trading at 61.58, below that stop, at the start of today's pre-close cycle. Sold at market immediately rather than leaving it unprotected further.",
+      "realized_pnl": -4.32,
+      "realized_pnl_pct": -3.67
+    },
+    {
+      "ticker": "KHC",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 24.955,
+      "exit_price": 24.44,
+      "shares": 40,
+      "entry_date": "2026-12-10",
+      "exit_date": "2026-12-14",
+      "exit_reason": "stop_loss",
+      "exit_note": "Daily trailing-stop ratchet computed a new level (24.495, from 12/11's low after a high-only new high) that was already ABOVE the live price (24.46) by the time of placement -- the already-breached-level edge case. Cancelled the old resting stop (24.18) and exited via immediate market sell instead of placing a stop already through the money.",
+      "realized_pnl": -20.63,
+      "realized_pnl_pct": -2.06
+    },
     {
       "ticker": "DDOG",
       "pattern": "Three Red Days Reversal",
