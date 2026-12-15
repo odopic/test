@@ -1,33 +1,13 @@
 {
   "open_positions": [
     {
-      "ticker": "PYPL",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 55.485,
-      "shares": 18,
-      "entry_date": "2026-12-11",
-      "stop_loss": 54.51,
-      "stop_order_id": "6b205792-6c55-4d41-bb36-f4a7dc64ecc8",
-      "target_price": 66.58
-    },
-    {
-      "ticker": "DASH",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 171.87,
-      "shares": 5,
-      "entry_date": "2026-12-11",
-      "stop_loss": 168.89,
-      "stop_order_id": "6b205793-2717-4309-8b2f-fc10bd90ee0b",
-      "target_price": 206.24
-    },
-    {
       "ticker": "PEP",
       "pattern": "Three Red Days Reversal",
       "entry_price": 139.00,
       "shares": 7,
       "entry_date": "2026-12-14",
-      "stop_loss": 132.44,
-      "stop_order_id": "6b2057e2-2206-40c0-ba2d-73a0d7337c51",
+      "stop_loss": 133.92,
+      "stop_order_id": "6b21a904-8c8c-4be3-8a31-96fb50c7b4ef",
       "target_price": 166.80
     },
     {
@@ -36,8 +16,8 @@
       "entry_price": 104.715,
       "shares": 9,
       "entry_date": "2026-12-14",
-      "stop_loss": 102.50,
-      "stop_order_id": "6b2057f5-55f9-4d29-beb1-7dd5a74dfad9",
+      "stop_loss": 102.72,
+      "stop_order_id": "6b21a903-b186-430c-be6a-56a7cd717a4d",
       "target_price": 125.66
     },
     {
@@ -46,8 +26,8 @@
       "entry_price": 176.1543,
       "shares": 5,
       "entry_date": "2026-12-14",
-      "stop_loss": 163.21,
-      "stop_order_id": "6b205806-932b-4212-9b7b-c79924ec5df1",
+      "stop_loss": 165.35,
+      "stop_order_id": "6b21a905-ed24-40a1-8814-dc687a300afc",
       "target_price": 211.39
     },
     {
@@ -56,22 +36,61 @@
       "entry_price": 77.0585,
       "shares": 12,
       "entry_date": "2026-12-14",
-      "stop_loss": 75.45,
-      "stop_order_id": "6b205817-4a0e-40c1-9b36-fd24e41c78a1",
+      "stop_loss": 75.54,
+      "stop_order_id": "6b21a903-05cb-4d6b-8547-c62970fc863a",
       "target_price": 92.47
+    },
+    {
+      "ticker": "CDW",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 170.52,
+      "shares": 5,
+      "entry_date": "2026-12-15",
+      "stop_loss": 165.00,
+      "stop_order_id": "6b21a92f-924b-4051-bb56-dd3535bd90a8",
+      "target_price": 204.62
+    }
+  ],
+  "closed_positions": [
+    {
+      "ticker": "PYPL",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 55.485,
+      "exit_price": 54.46,
+      "shares": 18,
+      "entry_date": "2026-12-11",
+      "exit_date": "2026-12-14",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (54.51, ratcheted up on 2026-12-14's cycle from 12/11's close-only new high) filled a few minutes after being re-placed, at 20:55:00 UTC. A short 3-day hold ending in a modest loss.",
+      "realized_pnl": -18.48,
+      "realized_pnl_pct": -1.85
+    },
+    {
+      "ticker": "DASH",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 171.87,
+      "exit_price": 168.9347,
+      "shares": 5,
+      "entry_date": "2026-12-11",
+      "exit_date": "2026-12-15",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (168.89, ratcheted up on 2026-12-14's cycle from 12/11's clean new high) filled mid-session at 15:14:41 UTC. A modest loss over the 4-day hold.",
+      "realized_pnl": -14.70,
+      "realized_pnl_pct": -1.71
     },
     {
       "ticker": "TEAM",
       "pattern": "Three Red Days Reversal",
       "entry_price": 123.935,
+      "exit_price": 121.6229,
       "shares": 7,
       "entry_date": "2026-12-14",
-      "stop_loss": 121.72,
-      "stop_order_id": "6b205825-c52c-4a19-a06c-0d55aeaaade2",
-      "target_price": 148.72
-    }
-  ],
-  "closed_positions": [
+      "exit_date": "2026-12-15",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (121.72, set at entry 12/14) filled mid-session at 14:58:49 UTC. A one-day hold ending in a modest loss.",
+      "realized_pnl": -16.20,
+      "realized_pnl_pct": -1.87
+    },
     {
       "ticker": "APP",
       "pattern": "Three Red Days Reversal",
