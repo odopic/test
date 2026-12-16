@@ -1,46 +1,6 @@
 {
   "open_positions": [
     {
-      "ticker": "PEP",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 139.00,
-      "shares": 7,
-      "entry_date": "2026-12-14",
-      "stop_loss": 133.92,
-      "stop_order_id": "6b21a904-8c8c-4be3-8a31-96fb50c7b4ef",
-      "target_price": 166.80
-    },
-    {
-      "ticker": "SBUX",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 104.715,
-      "shares": 9,
-      "entry_date": "2026-12-14",
-      "stop_loss": 102.72,
-      "stop_order_id": "6b21a903-b186-430c-be6a-56a7cd717a4d",
-      "target_price": 125.66
-    },
-    {
-      "ticker": "DDOG",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 176.1543,
-      "shares": 5,
-      "entry_date": "2026-12-14",
-      "stop_loss": 165.35,
-      "stop_order_id": "6b21a905-ed24-40a1-8814-dc687a300afc",
-      "target_price": 211.39
-    },
-    {
-      "ticker": "XEL",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 77.0585,
-      "shares": 12,
-      "entry_date": "2026-12-14",
-      "stop_loss": 75.54,
-      "stop_order_id": "6b21a903-05cb-4d6b-8547-c62970fc863a",
-      "target_price": 92.47
-    },
-    {
       "ticker": "CDW",
       "pattern": "Three Red Days Reversal",
       "entry_price": 170.52,
@@ -49,9 +9,88 @@
       "stop_loss": 165.00,
       "stop_order_id": "6b21a92f-924b-4051-bb56-dd3535bd90a8",
       "target_price": 204.62
+    },
+    {
+      "ticker": "DDOG",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 176.1543,
+      "shares": 5,
+      "entry_date": "2026-12-14",
+      "stop_loss": 172.57,
+      "stop_order_id": "6b22fa83-3c7d-4757-b50b-b3d38d221310",
+      "target_price": 211.39
+    },
+    {
+      "ticker": "GILD",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 155.6356,
+      "shares": 6,
+      "entry_date": "2026-12-16",
+      "stop_loss": 151.10,
+      "stop_order_id": "6b22fac7-7c46-4ccb-91d2-2ddf4ae1a6bb",
+      "target_price": 186.76
+    },
+    {
+      "ticker": "ORLY",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 85.935,
+      "shares": 11,
+      "entry_date": "2026-12-16",
+      "stop_loss": 84.00,
+      "stop_order_id": "6b22fada-53ed-4cd8-9c0c-7161db12abb9",
+      "target_price": 103.12
+    },
+    {
+      "ticker": "PAYX",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 107.1014,
+      "shares": 9,
+      "entry_date": "2026-12-16",
+      "stop_loss": 104.26,
+      "stop_order_id": "6b22fae8-7fd0-43ec-b8e4-453abb0a08f6",
+      "target_price": 128.52
     }
   ],
   "closed_positions": [
+    {
+      "ticker": "SBUX",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 104.715,
+      "exit_price": 101.87,
+      "shares": 9,
+      "entry_date": "2026-12-14",
+      "exit_date": "2026-12-16",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (102.72, ratcheted up on 2026-12-15's cycle from 12/14's close-only new high) gapped through right at market open at 14:30:00 UTC, filling at 101.87 -- below the stop trigger (normal stop_market behavior on a gap down).",
+      "realized_pnl": -25.63,
+      "realized_pnl_pct": -2.72
+    },
+    {
+      "ticker": "XEL",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 77.0585,
+      "exit_price": 76.785,
+      "shares": 12,
+      "entry_date": "2026-12-14",
+      "exit_date": "2026-12-16",
+      "exit_reason": "stop_loss",
+      "exit_note": "Daily trailing-stop ratchet computed a new level (77.01, from 12/15's low after a clean new high) that was already ABOVE the live price (76.775) by the time of the check -- the already-breached-level edge case. Cancelled the old resting stop (75.54) and exited via immediate market sell instead of placing a stop already through the money.",
+      "realized_pnl": -3.30,
+      "realized_pnl_pct": -0.35
+    },
+    {
+      "ticker": "PEP",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 139.00,
+      "exit_price": 136.1762,
+      "shares": 7,
+      "entry_date": "2026-12-14",
+      "exit_date": "2026-12-16",
+      "exit_reason": "stop_loss",
+      "exit_note": "Daily trailing-stop ratchet computed a new level (136.48, from 12/15's low after a high-only new high) that was already ABOVE the live price (136.185) by the time of the check -- the already-breached-level edge case. Cancelled the old resting stop (133.92) and exited via immediate market sell instead of placing a stop already through the money.",
+      "realized_pnl": -19.79,
+      "realized_pnl_pct": -2.03
+    },
     {
       "ticker": "PYPL",
       "pattern": "Three Red Days Reversal",
