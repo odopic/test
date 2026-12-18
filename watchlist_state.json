@@ -1,18 +1,5 @@
 {
-  "as_of_date": "2026-12-16",
-  "generated_at": "2026-12-17T13:15:00Z",
-  "candidates": [
-    {"ticker": "AAPL", "day1_close": 332.67, "day1_low": 331.28, "day2_close": 327.68, "day2_low": 327.63, "day3_close": 326.57, "day3_low": 323.20},
-    {"ticker": "TMUS", "day1_close": 157.69, "day1_low": 157.63, "day2_close": 155.86, "day2_low": 155.74, "day3_close": 154.07, "day3_low": 152.37},
-    {"ticker": "AZN", "day1_close": 180.50, "day1_low": 180.46, "day2_close": 177.31, "day2_low": 177.30, "day3_close": 173.58, "day3_low": 173.3501},
-    {"ticker": "HON", "day1_close": 224.17, "day1_low": 224.076, "day2_close": 217.28, "day2_low": 217.27, "day3_close": 215.94, "day3_low": 212.965},
-    {"ticker": "CSX", "day1_close": 47.87, "day1_low": 47.65, "day2_close": 47.01, "day2_low": 46.965, "day3_close": 46.82, "day3_low": 46.535},
-    {"ticker": "DASH", "day1_close": 172.40, "day1_low": 171.88, "day2_close": 167.88, "day2_low": 166.895, "day3_close": 166.06, "day3_low": 165.38},
-    {"ticker": "PCAR", "day1_close": 106.37, "day1_low": 106.34, "day2_close": 103.54, "day2_low": 103.53, "day3_close": 103.07, "day3_low": 102.795},
-    {"ticker": "ODFL", "day1_close": 166.10, "day1_low": 165.74, "day2_close": 163.33, "day2_low": 162.93, "day3_close": 162.42, "day3_low": 160.065},
-    {"ticker": "FAST", "day1_close": 51.83, "day1_low": 51.46, "day2_close": 51.315, "day2_low": 51.30, "day3_close": 51.24, "day3_low": 50.405},
-    {"ticker": "CTSH", "day1_close": 60.60, "day1_low": 60.00, "day2_close": 59.21, "day2_low": 58.6701, "day3_close": 57.70, "day3_low": 56.97},
-    {"ticker": "KHC", "day1_close": 24.40, "day1_low": 24.235, "day2_close": 23.64, "day2_low": 23.47, "day3_close": 23.31, "day3_low": 23.165},
-    {"ticker": "TTWO", "day1_close": 210.15, "day1_low": 209.78, "day2_close": 207.68, "day2_low": 206.17, "day3_close": 201.58, "day3_low": 197.54}
-  ]
+  "as_of_date": "2026-12-17",
+  "generated_at": "2026-12-18T13:15:00Z",
+  "candidates": []
 }
