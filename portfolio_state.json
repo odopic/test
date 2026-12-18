@@ -6,8 +6,8 @@
       "entry_price": 170.52,
       "shares": 5,
       "entry_date": "2026-12-15",
-      "stop_loss": 168.34,
-      "stop_order_id": "6b244bff-a1eb-4312-ac6a-5b6e2b273ac2",
+      "stop_loss": 175.14,
+      "stop_order_id": "6b259e0e-e953-4e10-a506-67947c1000b9",
       "target_price": 204.62
     },
     {
@@ -16,8 +16,8 @@
       "entry_price": 176.1543,
       "shares": 5,
       "entry_date": "2026-12-14",
-      "stop_loss": 180.19,
-      "stop_order_id": "6b244c00-c4dc-4d1b-b781-61205cddfbb2",
+      "stop_loss": 188.53,
+      "stop_order_id": "6b259e0d-bccf-4c7f-aaa9-9d1ff914a78b",
       "target_price": 211.39
     },
     {
@@ -36,8 +36,8 @@
       "entry_price": 85.935,
       "shares": 11,
       "entry_date": "2026-12-16",
-      "stop_loss": 84.00,
-      "stop_order_id": "6b22fada-53ed-4cd8-9c0c-7161db12abb9",
+      "stop_loss": 85.26,
+      "stop_order_id": "6b259e0e-9b0d-42e3-b8da-fbf9d75a80ca",
       "target_price": 103.12
     },
     {
@@ -46,8 +46,8 @@
       "entry_price": 107.1014,
       "shares": 9,
       "entry_date": "2026-12-16",
-      "stop_loss": 104.26,
-      "stop_order_id": "6b22fae8-7fd0-43ec-b8e4-453abb0a08f6",
+      "stop_loss": 105.94,
+      "stop_order_id": "6b259e0f-5449-4dea-8bd2-02f7ade0037e",
       "target_price": 128.52
     },
     {
@@ -56,8 +56,8 @@
       "entry_price": 156.3767,
       "shares": 5,
       "entry_date": "2026-12-17",
-      "stop_loss": 152.37,
-      "stop_order_id": "6b244c35-7aa0-4ce0-aea8-6f96e9a025af",
+      "stop_loss": 152.39,
+      "stop_order_id": "6b259e0c-2af2-4643-97b9-eedc5ca84c53",
       "target_price": 187.65
     },
     {
