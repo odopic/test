@@ -11,16 +11,6 @@
       "target_price": 204.62
     },
     {
-      "ticker": "DDOG",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 176.1543,
-      "shares": 5,
-      "entry_date": "2026-12-14",
-      "stop_loss": 199.11,
-      "stop_order_id": "6b299242-9b14-44a7-b115-e6c264ee1842",
-      "target_price": 211.39
-    },
-    {
       "ticker": "GILD",
       "pattern": "Three Red Days Reversal",
       "entry_price": 155.6356,
@@ -46,8 +36,8 @@
       "entry_price": 156.3767,
       "shares": 5,
       "entry_date": "2026-12-17",
-      "stop_loss": 158.89,
-      "stop_order_id": "6b299245-7766-4c33-bb4e-3642ce2a7731",
+      "stop_loss": 164.00,
+      "stop_order_id": "6b2ae39e-a3e9-4bed-9b48-f8e511c05c59",
       "target_price": 187.65
     },
     {
@@ -56,13 +46,26 @@
       "entry_price": 175.84,
       "shares": 0.203764,
       "entry_date": "2026-12-17",
-      "stop_loss": 172.34,
+      "stop_loss": 172.40,
       "stop_order_id": null,
       "target_price": 211.01,
       "note": "Fractional position (sub-$300-remaining-buying-power rule: sized via full remaining buying power $35.83 after TMUS left under $300) -- Robinhood rejects stop_market on fractional quantities. No standing stop order exists. Must be manually checked against stop_loss/target_price every cycle and sold immediately at market if the stop is breached."
     }
   ],
   "closed_positions": [
+    {
+      "ticker": "DDOG",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 176.1543,
+      "exit_price": 198.79,
+      "shares": 5,
+      "entry_date": "2026-12-14",
+      "exit_date": "2026-12-22",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC trailing stop (ratcheted up to 199.11 on the 2026-12-21 cycle after a clean new high) filled normally intraday on 2026-12-22 at 198.79. A win since the trailing stop had ratcheted well above entry before the pullback triggered it.",
+      "realized_pnl": 113.1485,
+      "realized_pnl_pct": 12.85
+    },
     {
       "ticker": "PAYX",
       "pattern": "Three Red Days Reversal",
