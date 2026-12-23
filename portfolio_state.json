@@ -16,8 +16,8 @@
       "entry_price": 155.6356,
       "shares": 6,
       "entry_date": "2026-12-16",
-      "stop_loss": 153.16,
-      "stop_order_id": "6b299243-a3d6-4b92-85cb-f9dc7554d413",
+      "stop_loss": 160.00,
+      "stop_order_id": "6b2c3513-a782-4c91-b11e-17e5aa856025",
       "target_price": 186.76
     },
     {
@@ -26,8 +26,8 @@
       "entry_price": 85.935,
       "shares": 11,
       "entry_date": "2026-12-16",
-      "stop_loss": 86.03,
-      "stop_order_id": "6b299244-b6b6-4b44-9ef8-48ef4429ae27",
+      "stop_loss": 87.04,
+      "stop_order_id": "6b2c3513-f1cc-4ad9-a342-3287c5cb6dcf",
       "target_price": 103.12
     },
     {
@@ -36,8 +36,8 @@
       "entry_price": 156.3767,
       "shares": 5,
       "entry_date": "2026-12-17",
-      "stop_loss": 164.00,
-      "stop_order_id": "6b2ae39e-a3e9-4bed-9b48-f8e511c05c59",
+      "stop_loss": 167.18,
+      "stop_order_id": "6b2c3514-d431-41a3-b13c-67a5c7a03b6d",
       "target_price": 187.65
     },
     {
@@ -46,10 +46,20 @@
       "entry_price": 175.84,
       "shares": 0.203764,
       "entry_date": "2026-12-17",
-      "stop_loss": 172.40,
+      "stop_loss": 174.11,
       "stop_order_id": null,
       "target_price": 211.01,
       "note": "Fractional position (sub-$300-remaining-buying-power rule: sized via full remaining buying power $35.83 after TMUS left under $300) -- Robinhood rejects stop_market on fractional quantities. No standing stop order exists. Must be manually checked against stop_loss/target_price every cycle and sold immediately at market if the stop is breached."
+    },
+    {
+      "ticker": "AMGN",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 474.62,
+      "shares": 2,
+      "entry_date": "2026-12-23",
+      "stop_loss": 465.46,
+      "stop_order_id": "6b2c351f-ad48-464d-b1a6-49ad6cea8d8a",
+      "target_price": 569.54
     }
   ],
   "closed_positions": [
