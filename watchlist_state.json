@@ -1,5 +1,15 @@
 {
-  "as_of_date": "2026-12-21",
-  "generated_at": "2026-12-22T13:10:00Z",
-  "candidates": []
+  "as_of_date": "2026-12-22",
+  "generated_at": "2026-12-23T13:12:00Z",
+  "candidates": [
+    {
+      "ticker": "AMGN",
+      "day1_close": 475.54,
+      "day1_low": 465.455,
+      "day2_close": 470.13,
+      "day2_low": 469.48,
+      "day3_close": 466.96,
+      "day3_low": 466.22
+    }
+  ]
 }
