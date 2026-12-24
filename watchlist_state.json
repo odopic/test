@@ -1,15 +1,33 @@
 {
-  "as_of_date": "2026-12-22",
-  "generated_at": "2026-12-23T13:12:00Z",
+  "as_of_date": "2026-12-23",
+  "generated_at": "2026-12-24T13:12:00Z",
   "candidates": [
     {
-      "ticker": "AMGN",
-      "day1_close": 475.54,
-      "day1_low": 465.455,
-      "day2_close": 470.13,
-      "day2_low": 469.48,
-      "day3_close": 466.96,
-      "day3_low": 466.22
+      "ticker": "WDAY",
+      "day1_close": 165.43,
+      "day1_low": 164.000,
+      "day2_close": 165.30,
+      "day2_low": 162.195,
+      "day3_close": 162.77,
+      "day3_low": 161.530
+    },
+    {
+      "ticker": "CTSH",
+      "day1_close": 60.24,
+      "day1_low": 59.78,
+      "day2_close": 60.05,
+      "day2_low": 59.51,
+      "day3_close": 59.72,
+      "day3_low": 59.085
+    },
+    {
+      "ticker": "TEAM",
+      "day1_close": 129.55,
+      "day1_low": 126.75,
+      "day2_close": 127.43,
+      "day2_low": 127.02,
+      "day3_close": 125.33,
+      "day3_low": 124.13
     }
   ]
 }
