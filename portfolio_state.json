@@ -6,8 +6,8 @@
       "entry_price": 170.52,
       "shares": 5,
       "entry_date": "2026-12-15",
-      "stop_loss": 179.22,
-      "stop_order_id": "6b299242-132d-491a-b22a-0a50b6c20b41",
+      "stop_loss": 184.02,
+      "stop_order_id": "6b2d86c2-e159-4bba-ba4b-9f22f92938e8",
       "target_price": 204.62
     },
     {
@@ -16,8 +16,8 @@
       "entry_price": 155.6356,
       "shares": 6,
       "entry_date": "2026-12-16",
-      "stop_loss": 160.00,
-      "stop_order_id": "6b2c3513-a782-4c91-b11e-17e5aa856025",
+      "stop_loss": 162.01,
+      "stop_order_id": "6b2d86c3-4072-4e3d-91ca-77a74caa8b50",
       "target_price": 186.76
     },
     {
@@ -26,8 +26,8 @@
       "entry_price": 85.935,
       "shares": 11,
       "entry_date": "2026-12-16",
-      "stop_loss": 87.04,
-      "stop_order_id": "6b2c3513-f1cc-4ad9-a342-3287c5cb6dcf",
+      "stop_loss": 88.55,
+      "stop_order_id": "6b2d86c3-1fe4-46a8-8c8a-cc7d227fe2b4",
       "target_price": 103.12
     },
     {
@@ -36,8 +36,8 @@
       "entry_price": 156.3767,
       "shares": 5,
       "entry_date": "2026-12-17",
-      "stop_loss": 167.18,
-      "stop_order_id": "6b2c3514-d431-41a3-b13c-67a5c7a03b6d",
+      "stop_loss": 169.70,
+      "stop_order_id": "6b2d86c4-dcae-4ddb-aab3-6b7cae23c87e",
       "target_price": 187.65
     },
     {
@@ -46,7 +46,7 @@
       "entry_price": 175.84,
       "shares": 0.203764,
       "entry_date": "2026-12-17",
-      "stop_loss": 174.11,
+      "stop_loss": 177.10,
       "stop_order_id": null,
       "target_price": 211.01,
       "note": "Fractional position (sub-$300-remaining-buying-power rule: sized via full remaining buying power $35.83 after TMUS left under $300) -- Robinhood rejects stop_market on fractional quantities. No standing stop order exists. Must be manually checked against stop_loss/target_price every cycle and sold immediately at market if the stop is breached."
@@ -57,8 +57,8 @@
       "entry_price": 474.62,
       "shares": 2,
       "entry_date": "2026-12-23",
-      "stop_loss": 465.46,
-      "stop_order_id": "6b2c351f-ad48-464d-b1a6-49ad6cea8d8a",
+      "stop_loss": 474.10,
+      "stop_order_id": "6b2d86c5-e68d-49f0-a02f-bc8a07b12543",
       "target_price": 569.54
     }
   ],
