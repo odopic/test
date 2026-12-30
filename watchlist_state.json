@@ -1,5 +1,24 @@
 {
-  "as_of_date": "2026-12-28",
-  "generated_at": "2026-12-29T13:11:00Z",
-  "candidates": []
+  "as_of_date": "2026-12-29",
+  "generated_at": "2026-12-30T13:09:39Z",
+  "candidates": [
+    {
+      "ticker": "TSLA",
+      "day1_close": 393.52,
+      "day1_low": 393.00,
+      "day2_close": 385.83,
+      "day2_low": 379.78,
+      "day3_close": 384.24,
+      "day3_low": 382.97
+    },
+    {
+      "ticker": "TTWO",
+      "day1_close": 211.25,
+      "day1_low": 210.66,
+      "day2_close": 210.20,
+      "day2_low": 207.95,
+      "day3_close": 208.82,
+      "day3_low": 206.31
+    }
+  ]
 }
