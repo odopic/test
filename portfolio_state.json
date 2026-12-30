@@ -9,39 +9,48 @@
       "stop_loss": 186.45,
       "stop_order_id": "6b341e17-34ee-468b-844f-a44183ac74fb",
       "target_price": 204.62
+    }
+  ],
+  "closed_positions": [
+    {
+      "ticker": "ORLY",
+      "pattern": "Three Red Days Reversal",
+      "entry_price": 85.935,
+      "exit_price": 89.715,
+      "shares": 11,
+      "entry_date": "2026-12-16",
+      "exit_date": "2026-12-30",
+      "exit_reason": "stop_loss",
+      "exit_note": "Daily trailing-stop ratchet computed a new level (90.34, from 12/29's low after a clean new high both close and high) that was already ABOVE the live price (89.745) by the time of the check -- the already-breached-level edge case. Cancelled the old resting stop (89.44) and exited via immediate market sell instead of placing a stop already through the money. A solid win locking in most of the run from 85.935 up near 90.",
+      "realized_pnl": 41.55,
+      "realized_pnl_pct": 4.40
     },
     {
       "ticker": "GILD",
       "pattern": "Three Red Days Reversal",
       "entry_price": 155.6356,
+      "exit_price": 164.57,
       "shares": 6,
       "entry_date": "2026-12-16",
-      "stop_loss": 163.20,
-      "stop_order_id": "6b341e17-1cde-476a-a112-372ad23018b6",
-      "target_price": 186.76
-    },
-    {
-      "ticker": "ORLY",
-      "pattern": "Three Red Days Reversal",
-      "entry_price": 85.935,
-      "shares": 11,
-      "entry_date": "2026-12-16",
-      "stop_loss": 89.44,
-      "stop_order_id": "6b341e18-c11f-44b4-8111-512ddcdf70a2",
-      "target_price": 103.12
+      "exit_date": "2026-12-30",
+      "exit_reason": "stop_loss",
+      "exit_note": "Daily trailing-stop ratchet computed a new level (164.60, from 12/29's low after a clean new high both close and high) that was still below the live price (164.62) at check time, so the new standing stop was placed normally -- but the price dropped through it within seconds, filling at 164.57. A solid win locking in most of the run from 155.64 up near 165.",
+      "realized_pnl": 53.58,
+      "realized_pnl_pct": 5.74
     },
     {
       "ticker": "TMUS",
       "pattern": "Three Red Days Reversal",
       "entry_price": 156.3767,
+      "exit_price": 170.605,
       "shares": 5,
       "entry_date": "2026-12-17",
-      "stop_loss": 170.60,
-      "stop_order_id": "6b341e19-044b-4ceb-b9b3-3eb846cdf7e4",
-      "target_price": 187.65
-    }
-  ],
-  "closed_positions": [
+      "exit_date": "2026-12-30",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (170.60, ratcheted up on 2026-12-29's cycle from 12/28's new high) filled mid-session at 15:33:24 UTC. A strong win locking in most of the run from 156.38 up near 172.",
+      "realized_pnl": 71.12,
+      "realized_pnl_pct": 9.10
+    },
     {
       "ticker": "AZN",
       "pattern": "Three Red Days Reversal",
