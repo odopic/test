@@ -1,17 +1,19 @@
 {
-  "open_positions": [
+  "open_positions": [],
+  "closed_positions": [
     {
       "ticker": "CDW",
       "pattern": "Three Red Days Reversal",
       "entry_price": 170.52,
+      "exit_price": 186.51,
       "shares": 5,
       "entry_date": "2026-12-15",
-      "stop_loss": 186.45,
-      "stop_order_id": "6b341e17-34ee-468b-844f-a44183ac74fb",
-      "target_price": 204.62
-    }
-  ],
-  "closed_positions": [
+      "exit_date": "2026-12-31",
+      "exit_reason": "stop_loss",
+      "exit_note": "Standing GTC stop (186.45, ratcheted up on 2026-12-29's cycle from 12/28's new high -- then unchanged on 12/30 since 12/29 made no new high) filled mid-morning at 15:25:59 UTC. A strong win locking in most of the run from 170.52 up near 189.",
+      "realized_pnl": 79.93,
+      "realized_pnl_pct": 9.38
+    },
     {
       "ticker": "ORLY",
       "pattern": "Three Red Days Reversal",
