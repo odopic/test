@@ -1,105 +1,28 @@
 {
-  "as_of_date": "2026-12-30",
-  "generated_at": "2026-12-31T13:09:38Z",
+  "as_of_date": "2026-12-31",
+  "generated_at": "2027-01-01T13:12:23Z",
   "candidates": [
-    {
-      "ticker": "AAPL",
-      "day1_close": 343.76,
-      "day1_low": 342.70,
-      "day2_close": 343.40,
-      "day2_low": 341.63,
-      "day3_close": 339.98,
-      "day3_low": 338.12
-    },
-    {
-      "ticker": "NFLX",
-      "day1_close": 64.60,
-      "day1_low": 63.915,
-      "day2_close": 63.03,
-      "day2_low": 62.96,
-      "day3_close": 62.28,
-      "day3_low": 62.20
-    },
-    {
-      "ticker": "ADBE",
-      "day1_close": 207.25,
-      "day1_low": 206.2485,
-      "day2_close": 205.01,
-      "day2_low": 203.19,
-      "day3_close": 201.79,
-      "day3_low": 201.20
-    },
-    {
-      "ticker": "INTU",
-      "day1_close": 279.92,
-      "day1_low": 279.19,
-      "day2_close": 277.85,
-      "day2_low": 274.54,
-      "day3_close": 275.70,
-      "day3_low": 275.19
-    },
-    {
-      "ticker": "ISRG",
-      "day1_close": 436.40,
-      "day1_low": 435.7042,
-      "day2_close": 432.49,
-      "day2_low": 431.11,
-      "day3_close": 429.76,
-      "day3_low": 426.0401
-    },
-    {
-      "ticker": "BKNG",
-      "day1_close": 151.58,
-      "day1_low": 150.25,
-      "day2_close": 149.19,
-      "day2_low": 148.22,
-      "day3_close": 146.78,
-      "day3_low": 146.31
-    },
-    {
-      "ticker": "VRTX",
-      "day1_close": 522.51,
-      "day1_low": 521.445,
-      "day2_close": 522.24,
-      "day2_low": 519.69,
-      "day3_close": 513.85,
-      "day3_low": 513.0101
-    },
-    {
-      "ticker": "AEP",
-      "day1_close": 126.90,
-      "day1_low": 126.56,
-      "day2_close": 126.41,
-      "day2_low": 125.41,
-      "day3_close": 124.86,
-      "day3_low": 124.57
-    },
-    {
-      "ticker": "IDXX",
-      "day1_close": 730.10,
-      "day1_low": 729.45,
-      "day2_close": 729.25,
-      "day2_low": 724.525,
-      "day3_close": 726.30,
-      "day3_low": 721.23
-    },
-    {
-      "ticker": "VRSK",
-      "day1_close": 215.00,
-      "day1_low": 214.77,
-      "day2_close": 214.82,
-      "day2_low": 213.2201,
-      "day3_close": 214.30,
-      "day3_low": 213.60
-    },
-    {
-      "ticker": "TTWO",
-      "day1_close": 210.20,
-      "day1_low": 207.95,
-      "day2_close": 208.82,
-      "day2_low": 206.31,
-      "day3_close": 205.78,
-      "day3_low": 204.55
-    }
+    {"ticker": "AAPL", "day1_close": 343.40, "day1_low": 341.63, "day2_close": 339.98, "day2_low": 338.12, "day3_close": 337.33, "day3_low": 335.10},
+    {"ticker": "NVDA", "day1_close": 140.11, "day1_low": 139.33, "day2_close": 136.67, "day2_low": 135.24, "day3_close": 134.85, "day3_low": 133.91},
+    {"ticker": "META", "day1_close": 722.07, "day1_low": 719.6052, "day2_close": 705.19, "day2_low": 699.20, "day3_close": 703.13, "day3_low": 693.2501},
+    {"ticker": "AVGO", "day1_close": 397.98, "day1_low": 397.50, "day2_close": 393.69, "day2_low": 390.6105, "day3_close": 386.85, "day3_low": 385.25},
+    {"ticker": "ASML", "day1_close": 1375.28, "day1_low": 1370.57, "day2_close": 1367.67, "day2_low": 1362.00, "day3_close": 1354.29, "day3_low": 1343.19},
+    {"ticker": "AMD", "day1_close": 476.95, "day1_low": 474.50, "day2_close": 473.05, "day2_low": 469.06, "day3_close": 466.37, "day3_low": 459.07},
+    {"ticker": "AZN", "day1_close": 176.70, "day1_low": 176.26, "day2_close": 175.66, "day2_low": 175.28, "day3_close": 175.45, "day3_low": 174.5401},
+    {"ticker": "INTU", "day1_close": 277.85, "day1_low": 274.54, "day2_close": 275.70, "day2_low": 275.19, "day3_close": 274.99, "day3_low": 270.82},
+    {"ticker": "AMAT", "day1_close": 298.04, "day1_low": 295.55, "day2_close": 291.13, "day2_low": 288.439, "day3_close": 286.24, "day3_low": 283.40},
+    {"ticker": "BKNG", "day1_close": 149.19, "day1_low": 148.22, "day2_close": 146.78, "day2_low": 146.31, "day3_close": 145.33, "day3_low": 144.2001},
+    {"ticker": "VRTX", "day1_close": 522.24, "day1_low": 519.69, "day2_close": 513.85, "day2_low": 513.0101, "day3_close": 512.51, "day3_low": 510.02},
+    {"ticker": "MU", "day1_close": 712.35, "day1_low": 708.87, "day2_close": 698.22, "day2_low": 694.16, "day3_close": 680.03, "day3_low": 672.47},
+    {"ticker": "LRCX", "day1_close": 181.22, "day1_low": 180.40, "day2_close": 175.84, "day2_low": 174.77, "day3_close": 172.29, "day3_low": 170.61},
+    {"ticker": "MRVL", "day1_close": 159.62, "day1_low": 158.80, "day2_close": 157.96, "day2_low": 156.37, "day3_close": 155.54, "day3_low": 153.62},
+    {"ticker": "AEP", "day1_close": 126.41, "day1_low": 125.41, "day2_close": 124.86, "day2_low": 124.57, "day3_close": 123.77, "day3_low": 123.24},
+    {"ticker": "IDXX", "day1_close": 729.25, "day1_low": 724.525, "day2_close": 726.30, "day2_low": 721.23, "day3_close": 721.82, "day3_low": 716.20},
+    {"ticker": "FAST", "day1_close": 52.40, "day1_low": 52.085, "day2_close": 51.85, "day2_low": 51.59, "day3_close": 50.83, "day3_low": 50.66},
+    {"ticker": "TTWO", "day1_close": 208.82, "day1_low": 206.31, "day2_close": 205.78, "day2_low": 204.55, "day3_close": 204.85, "day3_low": 202.67},
+    {"ticker": "ON", "day1_close": 67.55, "day1_low": 67.26, "day2_close": 66.52, "day2_low": 65.935, "day3_close": 65.46, "day3_low": 64.37},
+    {"ticker": "ILMN", "day1_close": 234.54, "day1_low": 233.71, "day2_close": 233.26, "day2_low": 231.13, "day3_close": 232.515, "day3_low": 229.69},
+    {"ticker": "ARM", "day1_close": 179.79, "day1_low": 178.965, "day2_close": 175.40, "day2_low": 173.27, "day3_close": 171.56, "day3_low": 169.65},
+    {"ticker": "DLTR", "day1_close": 151.14, "day1_low": 150.50, "day2_close": 149.38, "day2_low": 149.245, "day3_close": 147.44, "day3_low": 146.685}
   ]
 }
